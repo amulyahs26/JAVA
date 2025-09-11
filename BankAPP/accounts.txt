@@ -1,0 +1,4 @@
+1001|amulsy|1234|SB|1000.0
+1002|surabhi|8861|Current|6234.0
+1003|shravanth|9980|SB|6156.32
+1004|veena|8496|Current|5043.0
